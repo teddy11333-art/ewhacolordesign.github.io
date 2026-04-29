@@ -1,0 +1,584 @@
+@misc{cho2015electrowetting,
+  title={Electrowetting device},
+  author={Cho, Hyeon Gu and PARK, Yung Kyung and Lyu, Jae Jin},
+  year={2015},
+  month=sep # "~1",
+  publisher={Google Patents},
+  note={US Patent 9,122,050}
+}
+
+@misc{lee2014electrowetting,
+  title={Electrowetting display apparatus and method of manufacturing the same},
+  author={Lee, Sanghyun and Yungkyung, PARK and Dohyoung, KWON and Gichang, PARK and Lee, Jongseo and Giraldo, Andrea and Bergeron, Nicolas},
+  year={2014},
+  month=aug # "~19",
+  publisher={Google Patents},
+  note={US Patent 8,810,883}
+}
+
+@inproceedings{lee2022difference,
+  title={The Difference in Colour Categorization between South Korean and Chinese Language},
+  author={Lee, Junglim and Park, YungKyung},
+  booktitle={International Colour Association (AIC) Conference 2022},
+  pages={119},
+  year={2022}
+}
+
+@article{kim2020differences,
+  title={Differences in visual sensibility evaluation of basic color fashion materials in person and on digital screens},
+  author={Kim, JinYoung and Park, YungKyung},
+  journal={Science of emotion \& sensibility},
+  volume={23},
+  number={4},
+  pages={21--32},
+  year={2020}
+}
+
+@article{park2026sensitivity,
+  title={Sensitivity of Achromatic Color Considering Visual Attention},
+  author={Park, Daeun and Jeong, Lea and Song, KyoungSeo and Park, Yung Kyung},
+  journal={Color Research \& Application},
+  volume={51},
+  number={1},
+  pages={e70015},
+  year={2026},
+  publisher={John Wiley \& Sons, Inc. Hoboken, USA}
+}
+
+@article{park2016enhancement,
+  title={Enhancement of perceived sharpness by chroma contrast},
+  author={Park, YungKyung and Kim, YoonJung},
+  journal={Electronic Imaging},
+  volume={28},
+  pages={1--5},
+  year={2016},
+  publisher={Society for Imaging Science and Technology}
+}
+
+@misc{kim2025image,
+  title={Image acquisition apparatus for estimating illumination information by inputting multispectral images to a deep learning network and electronic apparatus including the same},
+  author={Kim, Woo-shik and Kang, Jewon and Kim, Jiwon and PARK, Yungkyung and OH, Hyejin and LEE, Byunguk},
+  year={2025},
+  month=nov # "~18",
+  note={US Patent 12,477,197}
+}
+
+@inproceedings{park202379,
+  title={79-2: Comparison of HDR MicroLED Display and High-Resolution (8K) Impact on Image Quality},
+  author={Park, YungKyung and Jeong, Younghoon and Moon, YoungSu},
+  booktitle={SID Symposium Digest of Technical Papers},
+  volume={54},
+  number={1},
+  pages={1113--1116},
+  year={2023},
+  organization={Wiley Online Library}
+}
+
+@article{park2021image,
+  title={Image quality for TV genre depending on viewers experience},
+  author={Park, YungKyung},
+  journal={방송공학회논문지},
+  volume={26},
+  number={3},
+  pages={308--320},
+  year={2021}
+}
+
+@inproceedings{park2006colour,
+  title={Colour appearance modelling for mobile displays},
+  author={Park, YungKyung and Li, ChangJun and Luo, M Ronnier and Choe, Wonhee and Lee, Seongdeok and Kim, Changyeong},
+  booktitle={Color and Imaging Conference},
+  volume={14},
+  pages={18--23},
+  year={2006},
+  organization={Society of Imaging Science and Technology}
+}
+
+@article{kim2018optimum,
+  title={Optimum display luminance depends on white luminance under various ambient illuminance conditions},
+  author={Kim, Minkoo and Jeon, Dong-Hwan and Kim, Jeong-Sik and Yu, Byung-Chang and Park, YungKyung and Lee, Seung-Woo},
+  journal={Optical Engineering},
+  volume={57},
+  number={2},
+  pages={024106--024106},
+  year={2018},
+  publisher={Society of Photo-Optical Instrumentation Engineers}
+}
+
+@article{yun2014evaluation,
+  title={Evaluation for the cognition and usability of HUD while driving},
+  author={Yun, BoRam and Park, DaEun and Kim, BoKyung and Cho, JuYung and Park, YungKyung},
+  journal={Science of Emotion and Sensibility},
+  volume={17},
+  number={3},
+  pages={117--128},
+  year={2014},
+  publisher={Korean Society for Emotion and Sensibility}
+}
+
+@inproceedings{park2008correcting,
+  title={Correcting Veiling Glare of Refined CIECAM02 for Mobile Display},
+  author={Park, YungKyung and Li, ChangJun and Luo, M Ronnier and Kwak, Youngshin and Park, Du-Sik and Kim, Changyeong},
+  booktitle={Conference on Colour in Graphics, Imaging, and Vision},
+  volume={4},
+  pages={36--40},
+  year={2008},
+  organization={Society of Imaging Science and Technology}
+}
+
+@article{park2018characteristic,
+  title={The characteristic of image quality perception of elderly group: according to the comparison with adult group},
+  author={Park, DaEun and Park, YungKyung},
+  journal={Journal of Information Display},
+  volume={19},
+  number={3},
+  pages={111--120},
+  year={2018},
+  publisher={Taylor \& Francis}
+}
+
+@inproceedings{park202113,
+  title={13-1: Invited Paper: Color Quality for Large MicroLED TV},
+  author={Park, Daeun and Park, YungKyung},
+  booktitle={SID Symposium Digest of Technical Papers},
+  volume={52},
+  number={1},
+  pages={149--152},
+  year={2021},
+  organization={Wiley Online Library}
+}
+
+@article{park2015refined,
+  title={Refined CIECAM02 for bright surround conditions},
+  author={Park, YungKyung and Luo, Ming Ronnier and Li, Chang Jun and Kwak, Youngshin},
+  journal={Color Research \& Application},
+  volume={40},
+  number={2},
+  pages={114--124},
+  year={2015},
+  publisher={Wiley Online Library}
+}
+
+@article{park2025systematic,
+  title={A Systematic Framework for Seasonal Color Palettes Classification},
+  author={Park, YungKyung},
+  journal={한국색채학회논문집},
+  volume={39},
+  number={3},
+  pages={83--91},
+  year={2025}
+}
+
+@inproceedings{park2008testing,
+  title={Testing colour appearance models for mobile phones using complex images},
+  author={Park, YungKyung and Li, ChangJun and Luo, M Ronnier and Kwak, Youngshin and Park, Du-Sik and Kim, Changyeong},
+  booktitle={Color and Imaging Conference},
+  volume={16},
+  pages={136--140},
+  year={2008},
+  organization={Society of Imaging Science and Technology}
+}
+
+@article{park2023observation,
+  title={Observation of image quality for HDR micro LED display},
+  author={Park, Daeun and Jeong, Younghoon and Moon, YoungSu and Park, YungKyung},
+  journal={Displays},
+  volume={79},
+  pages={102498},
+  year={2023},
+  publisher={Elsevier}
+}
+
+@article{park2009preference,
+  title={Preference study of Korean female face skin color for HD image},
+  author={Park, YungKyung and Choi, Gyoung Sil},
+  journal={한국색채학회 학술대회},
+  pages={94--98},
+  year={2009}
+}
+
+@article{yun2014relationship,
+  title={The relationship of nearly white background colors and readability of tablet PC},
+  author={Yun, Bo-Ram and Park, YungKyung},
+  journal={Science of Emotion and Sensibility},
+  volume={17},
+  number={2},
+  pages={35--44},
+  year={2014},
+  publisher={Korean Society for Emotion and Sensibility}
+}
+
+@article{choi2013vehicle,
+  title={Vehicle HUD's cognitive emotional evaluation-Focused on color visibility of driving information},
+  author={Choi, Won-Jung and Lee, Won-Jung and Lee, Seol-Hee and Park, YungKyung},
+  journal={Science of Emotion and Sensibility},
+  volume={16},
+  number={2},
+  pages={195--206},
+  year={2013},
+  publisher={Korean Society for Emotion and Sensibility}
+}
+
+@inproceedings{park2020p,
+  title={P-197: Late-News-Poster: Visual Advantages of Curved Displays for Working Efficiency},
+  author={Park, Daeun and Seo, Wonyoung and Cho, JaeEun and Hong, HaeRyung and Kim, YoonJung and Park, YungKyung},
+  booktitle={SID Symposium Digest of Technical Papers},
+  volume={51},
+  number={1},
+  pages={1423--1426},
+  year={2020},
+  organization={Wiley Online Library}
+}
+
+@article{hong2019perception,
+  title={Perception of Fluorescent Colors on Paper and Display},
+  author={Hong, HaeRyung and Park, YungKyung},
+  journal={Journal of Korea Society of Color Studies},
+  volume={33},
+  number={3},
+  year={2019}
+}
+
+@article{jang2018classification,
+  title={Classification of iris colors and patterns in Koreans},
+  author={Jang, HyeJung and Yoon, JinSook and Kim, Yoon-Jung and Park, YungKyung},
+  journal={Healthcare Informatics Research},
+  volume={24},
+  number={3},
+  pages={227--235},
+  year={2018},
+  publisher={Korean Society of Medical Informatics}
+}
+
+@article{park2012study,
+  title={Study on full color RGB LED source lighting for general lighting and Improvement of CRI (Color Rendering Index)},
+  author={Park, Yung-Kyung},
+  journal={Science of Emotion and Sensibility},
+  volume={15},
+  number={3},
+  pages={381--388},
+  year={2012}
+}
+
+@article{park2018human,
+  title={Human factors of UHD viewing experiences for two different age groups},
+  author={Park, YungKyung and Kim, YoonJung and Park, Daeun},
+  journal={Journal of Information Display},
+  volume={19},
+  number={1},
+  pages={25--37},
+  year={2018},
+  publisher={Taylor \& Francis}
+}
+
+@article{choi2020compensation,
+  title={Compensation of color breaking in bi-focal depth-switchable integral floating augmented reality display with a geometrical phase lens},
+  author={Choi, Hee-Jin and Park, YungKyung and Lee, Hyeontaek and Joo, Kyung-Il and Lee, Tae-Hyun and Hong, Sunghee and Kim, Hak-Rin},
+  journal={Optics Express},
+  volume={28},
+  number={24},
+  pages={35548--35560},
+  year={2020},
+  publisher={Optical Society of America}
+}
+
+@article{in2025impact,
+  title={The Impact of Color Schemes Inducing Visual Complexity on Memory},
+  author={In, YoungEun and Park, YungKyung},
+  journal={Archives of Design Research},
+  volume={38},
+  number={3},
+  pages={293--305},
+  year={2025},
+  publisher={Korean Society of Design Science}
+}
+
+@inproceedings{park2010approach,
+  title={Approach to CRI (Colour Rendering Index) for full colour RGB LED source lighting},
+  author={Park, YungKyung},
+  booktitle={Color and Imaging Conference},
+  volume={18},
+  pages={371--374},
+  year={2010},
+  organization={Society of Imaging Science and Technology}
+}
+
+@article{park2015emotion,
+  title={Emotion Research of Paper-like E-ink E-book},
+  author={Park, YungKyung and Lee, Hye-Mi and Lee, Seol-Hee},
+  journal={Science of Emotion and Sensibility},
+  volume={18},
+  number={4},
+  pages={119--128},
+  year={2015},
+  publisher={Korean Society for Emotion and Sensibility}
+}
+
+@article{kim2017optimal,
+  title={Optimal Safety Color of Working Garment for Forestry Industry},
+  author={Kim, HeeJin and Lee, Kyungmin and Park, DaEun and Park, YungKyung},
+  journal={AIC 2017 Jeju},
+  pages={292--295},
+  year={2017}
+}
+
+@inproceedings{park2022p,
+  title={P-33: Measuring Color Strength for Wide Color Gamut OLEDs},
+  author={Park, YungKyung},
+  booktitle={SID Symposium Digest of Technical Papers},
+  volume={53},
+  number={1},
+  pages={1172--1175},
+  year={2022},
+  organization={Wiley Online Library}
+}
+
+@article{park2020cognitive,
+  title={Cognitive effect on image quality in full ultra-high definition (8 K)},
+  author={Park, DaEun and Kim, YoonJung and Park, YungKyung},
+  journal={Journal of Information Display},
+  volume={21},
+  number={2},
+  pages={103--111},
+  year={2020},
+  publisher={Taylor \& Francis}
+}
+
+@article{kim2017study,
+  title={A Study on Volumetric of Knit Material Weave Interval},
+  author={Kim, Eunjung and Park, YungKyung},
+  journal={AIC 2017 Jeju},
+  pages={194--197},
+  year={2017}
+}
+
+@article{lee2022colour,
+  title={Colour Prediction Method Developed from Digitized Korean Court Documentary Painting-Focused on the Paintings of King Jeongjo's Procession to Suwon},
+  author={Lee, Junglim and Park, YungKyung},
+  journal={한국색채학회논문집},
+  volume={36},
+  number={4},
+  pages={31--40},
+  year={2022}
+}
+
+@article{kim2016image,
+  title={Image quality assessment comparison between local and whole color rendering on large display},
+  author={Kim, Yoonjung and Park, Daeun and Park, Yungkyung},
+  journal={Electronic Imaging},
+  volume={28},
+  pages={1--6},
+  year={2016},
+  publisher={Society for Imaging Science and Technology}
+}
+
+@incollection{park2015evaluation,
+  title={Evaluation for the usage of HUD contents depending on gender while driving},
+  author={Park, YungKyung and Park, DaEun},
+  booktitle={SIGGRAPH Asia 2015 Head-Up Displays and their Applications},
+  pages={1--2},
+  year={2015}
+}
+
+@inproceedings{oh2025illumination,
+  title={Illumination Spectrum Estimation for Multispectral Images via Surface Reflectance Modeling and Spatial-Spectral Feature Generation},
+  author={Oh, Hyejin and Kim, Woo-Shik and Lee, Sangyoon and Park, YungKyung and Kang, Je-Won},
+  booktitle={Proceedings of the Computer Vision and Pattern Recognition Conference},
+  pages={2215--2225},
+  year={2025}
+}
+
+@article{kim2021pilot,
+  title={A pilot clinical study of ocular prosthesis fabricated by three-dimensional printing and sublimation technique},
+  author={Kim, Bo Ram and Kim, So Hyun and Ko, JaeSang and Baek, Seung Woon and Park, Yung Kyung and Kim, Yoon Jung and Yoon, Jin Sook},
+  journal={Korean journal of ophthalmology: KJO},
+  volume={35},
+  number={1},
+  pages={37},
+  year={2021}
+}
+
+@article{kim2019amendment,
+  title={Amendment of CIECAM02 with a technical extension to compensate Helmholtz-Kohlrausch effect for chromatic characterization of display devices},
+  author={Kim, Minkoo and Jo, Jae-Hee and Park, YungKyung and Lee, Seung-Woo},
+  journal={Displays},
+  volume={56},
+  pages={1--10},
+  year={2019},
+  publisher={Elsevier}
+}
+
+@article{oh2018visual,
+  title={The visual temperature of textile},
+  author={Oh, Jiyeon and Park, YungKyung},
+  journal={Science of Emotion and Sensibility},
+  volume={21},
+  number={1},
+  pages={155--164},
+  year={2018},
+  publisher={Korean Society for Emotion and Sensibility}
+}
+
+@article{won2020impact,
+  title={The impact of signboard-building color combinations on color harmony and legibility},
+  author={Won, Seahwa and Lee, YounJin and Park, YungKyung},
+  journal={Color Research \& Application},
+  volume={45},
+  number={3},
+  pages={527--541},
+  year={2020},
+  publisher={Wiley Online Library}
+}
+
+@inproceedings{park201979,
+  title={79-2: Hyperrealism in full ultra high-definition 8K display},
+  author={Park, Daeun and Kim, YoonJung and Park, YungKyung},
+  booktitle={SID Symposium Digest of Technical Papers},
+  volume={50},
+  number={1},
+  pages={1138--1141},
+  year={2019},
+  organization={Wiley Online Library}
+}
+
+@article{park2023배색의,
+  title={배색의 증가에 따른 단맛 연상 예측},
+  author={Park, Yung Kyung},
+  journal={한국색채학회논문집},
+  year={2023}
+}
+
+@article{park2017study,
+  title={A Study on Image Quality Preference by Image Brightness and Saturation-a Comparison between Adult Group and Elderly Group},
+  author={Park, DaEun and Park, YungKyung},
+  journal={AIC 2017 Jeju},
+  pages={424--427},
+  year={2017}
+}
+
+@article{park2016lightness,
+  title={Lightness perception for different size displays under various surround conditions},
+  author={Park, YungKyung and Kim, Hyosun and Seo, Young-jun and Kim, YoonJung},
+  journal={Electronic Imaging},
+  volume={28},
+  pages={1--5},
+  year={2016},
+  publisher={Society for Imaging Science and Technology}
+}
+
+@article{park2022determining,
+  title={Determining the color appearance of Helmholtz-Kohlrausch effect for self-emissive displays},
+  author={Park, YungKyung},
+  journal={Journal of Information Display},
+  volume={23},
+  number={3},
+  pages={235--242},
+  year={2022},
+  publisher={Taylor \& Francis}
+}
+
+@misc{lee2017electrowetting,
+  title={Electrowetting display apparatus and method of manufacturing the same},
+  author={Lee, Sanghyun and Yungkyung, PARK and Dohyoung, KWON and Gichang, PARK and Lee, Jongseo and Giraldo, Andrea and Bergeron, Nicolas},
+  year={2017},
+  month=mar # "~28",
+  publisher={Google Patents},
+  note={US Patent 9,607,557}
+}
+
+@inproceedings{park2007applying,
+  title={Applying CIECAM02 for mobile display viewing conditions},
+  author={Park, YungKyung and Li, ChangJun and Luo, M Ronnier and Kwak, Youngshin and Park, Du-Sik and Kim, Changyeong},
+  booktitle={Color and imaging conference},
+  volume={15},
+  pages={169--173},
+  year={2007},
+  organization={Society of Imaging Science and Technology}
+}
+
+@article{park2013correcting,
+  title={Correcting veiling glare of refined CIECAM02 for mobile display},
+  author={Park, YungKyung and Luo, Ming Ronnier and Li, Chang Jun and Kwak, Youngshin and Park, Du-Sik and Kim, Changyeong},
+  journal={Color Research \& Application},
+  volume={38},
+  number={1},
+  pages={14--21},
+  year={2013},
+  publisher={Wiley Online Library}
+}
+
+@article{min2024order,
+  title={Order Effect of Warm-Cool Judgment of Colors},
+  author={Min, Jihae and Park, YungKyung},
+  journal={Archives of Design Research},
+  volume={37},
+  number={4},
+  pages={119--131},
+  year={2024}
+}
+
+@article{oh2017study,
+  title={Study on the warm-cool sense of the textile material and color},
+  author={Oh, Jiyeon and Park, Yungkyung},
+  journal={AIC 2017 Jeju},
+  pages={185--188},
+  year={2017}
+}
+
+@article{hong2017blue,
+  title={Blue Fluorescent Color on Displays},
+  author={Hong, Haeryung and Park, Yungkyung},
+  journal={AIC 2017 Jeju},
+  pages={440--443},
+  year={2017}
+}
+
+@article{choi2021flicker,
+  title={Flicker-Free Fringe-Field Switching Liquid Crystal Display Operable at Extremely Low Frequencies for Power Saving},
+  author={Choi, Jun-Chan and Lee, Jae-Won and Lee, Dong-Jin and Park, YungKyung and Kim, Hak-Rin},
+  journal={Advanced Engineering Materials},
+  volume={23},
+  number={9},
+  pages={2100174},
+  year={2021},
+  publisher={Wiley Online Library}
+}
+
+@inproceedings{kim2016visual,
+  title={Visual comfort of head mounted displays},
+  author={Kim, Yoonjung and Park, Juyeon and Jun, Yuna and Kim, Hyosun and Seo, Young Jun and Park, Yungkyung},
+  booktitle={23rd International Display Workshops in conjunction with Asia Display, IDW/AD 2016},
+  pages={1662--1664},
+  year={2016},
+  organization={Society for Information Display}
+}
+
+@article{min2026correlation,
+  title={Correlation Between Color Categorization and Warm-Cool Judgment},
+  author={Min, Jihae and Park, YungKyung},
+  journal={Color Research \& Application},
+  volume={51},
+  number={1},
+  pages={e70019},
+  year={2026},
+  publisher={John Wiley \& Sons, Inc. Hoboken, USA}
+}
+
+@article{han2025emotional,
+  title={Emotional Evaluation of Juxtaposition Mixtures: The Influence of Value Contrast},
+  author={Han, Eunji and Park, Yung Kyung},
+  journal={Archives of Design Research},
+  volume={38},
+  number={4},
+  pages={333--345},
+  year={2025},
+  publisher={Korean Society of Design Science}
+}
+
+@article{han2017assessing,
+  title={Assessing on the Perceived Extension According to the Brightness Composition of Space},
+  author={Han, EunJi and Park, YungKyung},
+  journal={AIC 2017 Jeju},
+  pages={312--315},
+  year={2017}
+}
